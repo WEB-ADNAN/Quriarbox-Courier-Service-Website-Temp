@@ -1,0 +1,476 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+ul ,ol{
+    list-style-type: none;
+}
+body{
+    background-color: #FFF7E7;
+}
+p {
+    margin-bottom: 0;
+}
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0;
+}
+/*====== nav bar starts here======*/
+.navbar-nav .nav-link {
+    padding-right: 25px!important;
+    padding-left: 0!important;
+    color: #817382;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Raleway", sans-serif;
+    transition: ease-in-out .3s;
+}
+.navbar-nav .nav-link:hover{
+    color: #F95C19;
+}
+.btns i{
+    color: #FFAF0F;
+    width: 49px;
+    height: 49px;
+    background-color: #FFEDC9;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 6px;
+    margin-right: 9px;
+}
+.btns a{
+    padding: 12px 20px;
+    color: #F95C19;
+    background-color: #FFE4D9;
+    border: 1px solid #B36969;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Oxanium", sans-serif;
+}
+.navbar {
+    --bs-navbar-padding-y: 15px;
+    background-color: #FFFBF5;
+}
+/*====== header starts here======*/
+#header{
+    padding-top: 170px;
+    padding-bottom: 170px;
+}
+.header-content p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 120%;
+    padding-bottom: 41px;
+    padding-right: 87px;
+}
+.header-content h2{
+    margin-bottom: 16px!important;
+    padding-top: 90px;
+}
+.header-content a{
+    padding: 12px 20px;
+    color: #FFF;
+    background-color: #F95C19;
+    font-size: 20px;
+    border-radius: 5px;
+}
+/*====== service starts here======*/
+#service{
+    padding-bottom: 172px;
+}
+.headline h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: #F95C19;
+    line-height: 0;
+}
+.headline p{
+    font-size: 39px;
+    font-weight: 800;
+    padding-top: 11px;
+    padding-bottom: 86px;
+}
+.service-container{
+    padding: 104px 62px 61px 62px;
+    background-color: #FFF;
+}
+.service-container h2{
+    font-size: 25px;
+    font-weight: 800;
+    padding-top: 29px;
+    padding-bottom: 32px;
+}
+.service-container p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 145%;
+    padding-bottom: 41px;
+}
+.circle{
+    position: relative;
+    z-index: 99;
+}
+.service-container .circle::after{
+    position: absolute;
+    content: '';
+    top: -35px;
+    left: 50%;
+    width: 68px;
+    height: 68px;
+    background-color: #FFAF0F;
+    border-radius: 50%;
+    transform: translate(-50%);
+    z-index: -1;
+}
+.points ul li i{
+    color: #F95C19;
+    font-size: 7px;
+}
+.points ul li span{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 120%;
+    margin-left: 11px;
+}
+ol, ul {
+    padding-left: 0;
+}
+.service-container a{
+    color: #F95C19;
+    padding: 12px 0;
+    width: 100%;
+    border: 1px solid #F95C19;
+    display: block;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    transition: ease-in-out .3s;
+}
+.service-container a:hover{
+    background-color: #F95C19;
+    color: #FFF;
+}
+/*====== icon starts here======*/
+.icon-1 h2{
+    font-size: 39px;
+    font-weight: 800;
+    color: #F95C19;
+    margin-top: 5px;
+}
+.icon-1 p{
+    font-size: 20px;
+    font-weight: 700;
+    color: #464558;
+}
+#icon{
+    padding-bottom: 162px;
+}
+/*====== icon ends here======*/
+
+/*====== fast starts here======*/
+.img{
+    position: relative;
+}
+.image-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
+.image-content h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: #F95C19;
+    padding-bottom: 16px;
+}
+.image-content p{
+    font-size: 25px;
+    font-weight: 400;
+    color: #FFF;
+    line-height: 120%;
+    padding-right: 10px;
+}
+#fast{
+    padding-bottom: 149px;
+}
+/*====== TESTIMONIAL starts here======*/
+.test-text h2{
+    font-size: 31px;
+    font-weight: 700;
+    color: #F95C19;
+    line-height: 0;
+    padding-bottom: 10px;
+}
+.test-text p{
+    font-size: 39px;
+    font-weight: 800;
+    color: #11111D;
+}
+.test-headline{
+    padding-bottom: 89px;
+}
+.test-container{
+    background-color: #FFF;
+    padding: 39px 29px 34px 38px;
+}
+.test-container h2{
+    font-size: 25px;
+    font-weight: 700;
+    color: #F95C19;
+    line-height: 120%;
+}
+.test-container p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #464558;
+    line-height: 145%;
+}
+.test-icon{
+    padding-top: 28px;
+    gap: 7px;
+}
+.test-icon i{
+    color: #F95C19;
+}
+.client-text h4{
+    font-size: 16px;
+    font-weight: 700;
+    color: #222132;
+}
+.client-text p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #464558;
+}
+#TESTIMONIAL{
+    padding-bottom: 172px;
+}
+/*====== nav bar starts here======*/
+.request-content h4{
+    font-size: 24px;
+    font-weight: 700;
+    color: #F95C19;
+    line-height: 0;
+    padding-top: 13px;
+    padding-bottom: 20px;
+}
+.request-content h2{
+    font-size: 39px;
+    font-weight: 800;
+    color: #222132;
+    line-height: 110%;
+}
+.request-content p{
+    font-size: 25px;
+    font-weight: 600;
+    color: #222132;
+    line-height: 120%;
+}
+.sub input::placeholder{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #9291A1;
+}
+.formation input{
+    border: 1px solid #C5C5D2;
+    background-color: transparent;
+    border-radius: 8px;
+    width: 423px;
+    height: 49px;
+}
+.formation-1 input{
+    border: 1px solid #C5C5D2;
+    background-color: transparent;
+    border-radius: 8px;
+    width: 423px;
+    padding-bottom: 154px;
+}
+.request-btn {
+    background-color: #F95C19;
+    border-radius: 12px;
+    padding: 12px 0;
+    margin-top: 44px;
+}
+.request-btn a{
+    color: #FFF;
+    font-size: 20px;
+    font-weight: 700;
+
+}
+.request-btn i{
+    color: #FFF;
+}
+#request{
+    padding-bottom: 200px;
+}
+/*====== find starts here======*/
+.find-text h2{
+    font-size: 31px;
+    font-weight: 700;
+    color: #F95C19;
+    line-height: 0;
+    padding-bottom: 13px;
+}
+.find-text p{
+    font-size: 39px;
+    font-weight: 800;
+    color: #222132;
+    line-height: 110%;
+    padding-bottom: 85px;
+}
+.map iframe{
+    width: 761px;
+    height: 428px;
+}
+.map-content{
+    padding: 81px 126px 82px 88px;
+    background-color: #FFF;
+}
+.map-content h2{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    color: #464558;
+    padding-bottom: 27px;
+}
+dl, ol, ul {
+    margin-bottom: 15px;
+}
+.map-content ul li span{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #464558;
+    padding-left: 15px;
+}
+.map-content ul li i{
+    width: 18px;
+    height: 22px;
+    color: #FFAF0F;
+}
+.map-icons i{
+    font-size: 22px;
+    color: #EBEBF5;
+    padding-right: 24px;
+}
+.map-icons i:hover{
+    color: #F95C19;
+}
+.map-icons{
+    padding-top: 40px;
+}
+.find-contact{
+    padding-top: 55px;
+}
+.find-contact i{
+    font-size: 30px;
+    color: #FFF;
+}
+.find-contact a{
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFF;
+    padding: 22px 113px;
+    background-color: #F95C19;
+    border-radius: 5px;
+}
+#find{
+    padding-bottom: 183px;
+}
+/*====== update starts here======*/
+#update{
+    background-color: #222132;
+    padding-top: 84px;
+    padding-bottom: 84px;
+}
+.update-left h2{
+    font-size: 39px;
+    font-weight: 800;
+    color: #FFF;
+    line-height: 110%;
+    padding-bottom: 12px;
+}
+.update-left p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFF;
+    line-height: 145%;
+}
+.update-right h2{
+    font-size: 18px;
+    font-weight: 700;
+    color: #F95C19;
+    padding-bottom: 13px;
+}
+.update-form input{
+    border: 1px solid #C5C5D2;
+    background-color: transparent;
+    border-radius: 8px;
+    width: 386px;
+    height: 49px;
+}
+.update-form input::placeholder{
+    color: #7B7A8B;
+}
+.update-form a{
+    padding: 12px 20px;
+    color: #FFF;
+    background-color: #F95C19;
+    margin-left: 16px;
+    border-radius: 5px;
+}
+
+/*====== footer-1 starts here======*/
+#footer-1{
+    background-color: #2F2E41;
+}
+.footer1-logo p{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    color: #9291A1;
+    padding-top: 12px;
+}
+.footer1-text h2{
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFF;
+    padding-bottom: 22px;
+}
+.footer1-text p{
+    font-size: 16px;
+    font-weight: 600;
+    color: #9291A1;
+    line-height: 22px;
+    padding-bottom: 7px;
+}
+#footer-1{
+    padding-bottom: 56px;
+    padding-top: 50px;
+}
+
+/*====== footer-1 ends here======*/
+
+/*====== footer2 starts here======*/
+#footer2{
+    background-color: #222132;
+    padding: 30px 0;
+}
+.footer2-text p{
+    color: #DBDBE9;
+    font-size: 13px;
+    font-weight: 500;
+}
+.footer2-text2 p{
+    color: #DBDBE9;
+    font-size: 13px;
+    font-weight: 500;
+}
+.footer2-text2 span{
+    color: #F95C19;
+}
